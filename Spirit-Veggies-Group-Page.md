@@ -4,7 +4,9 @@
 
 Jackson Conte:
 
-Adam Yoshinaga:
+[Adam Yoshinaga](https://github.com/yossshhhh): Hello, my name's Adam and I'm a 3rd year Cognitive Science student (only non-cs major in the group!). Outside of school (pre-pandemic) I enjoy playing hockey, writing satire for the school [newspaper](http://themq.org/author/ayoshinaga/), and going to lots and lots of concerts! My spirit vegetable would definitely be a cauliflower, not for any particular reason other than the fact that lately I've been really into cooking dishes that involve some sort of cauliflower! It's pretty great not gonna lie :)
+
+<img src="https://static.wikia.nocookie.net/bigidea/images/9/91/CallieFlowerPromo.png/revision/latest/scale-to-width-down/175?cb=20160104180057">
 
 Anurag Asthana:
 
