@@ -20,7 +20,7 @@ Hi, my name is Ahmed, and I'm a 4th year computer engineering student. My spirit
 <img src="https://www.dlf.pt/dfpng/middlepng/112-1126551_veggietales-ziggy-from-starfleet-broccoli-veggie-tales-characters.png" alt="broccoli" width="200"/>
 
 [Roger Ji](https://github.com/rogerji110): Hey y'all! I'm Roger, a 2nd year CS major from the Bay Area. With quarantine, I've spent a lot of time on self improvement, such as eating healthier and lifting frequently. I have 3 pets--2 dogs and a cat, and I'm so glad they're here or else I would've gone crazy being stuck at home all the time. My spirit veggie would have to be scallions, since I really resonate with the allow us to introduce ourselves meme :). Link to my personal github page [here](https://rogerji110.github.io/wi21-cse110-lab3/)
-<img src ="https://static.wikia.nocookie.net/villains/images/9/93/Salezmunz.jpg/revision/latest?cb=20140701034850 alt="scallions" height="400" />
+<img src="https://static.wikia.nocookie.net/villains/images/9/93/Salezmunz.jpg/revision/latest?cb=20140701034850" alt="scallions" height="400" />
 
 [Noah Verdegan](https://github.com/noahverdegan):
 Hi all! I'm Noah Verdegan and I'm a second year Computer Science student in Revelle. I've spent quarantine playing games (recently into Celeste and Skyrim), watching anime, and walking my dog. My sprit vegetable is the asparagus because much like an asparagus I am tall and thin.
