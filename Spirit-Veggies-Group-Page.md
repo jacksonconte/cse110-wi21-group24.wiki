@@ -2,7 +2,9 @@
 
 ### Who are the Spirit Veggies?
 
-Jackson Conte:
+[Jackson Conte](github.com/jacksonconte): Hi, my name's Jackson and I'm a second year CS major. Besides writing code, I also like to write music and short fiction, although none of it is particularly good. My spirit vegetable is a tomato because it's not actually a vegetable. It has impostor syndrome, just like me!
+
+<img src="https://i.pinimg.com/originals/96/e7/6c/96e76c3fef25f5666910c11bf850f646.jpg">
 
 [Adam Yoshinaga](https://github.com/yossshhhh): Hello, my name's Adam and I'm a 3rd year Cognitive Science student (only non-cs major in the group!). Outside of school (pre-pandemic) I enjoy playing hockey, writing satire for the school [newspaper](http://themq.org/author/ayoshinaga/), and going to lots and lots of concerts! My spirit vegetable would definitely be a cauliflower, not for any particular reason other than the fact that lately I've been really into cooking dishes that involve some sort of cauliflower! It's pretty great not gonna lie :)
 
