@@ -35,5 +35,6 @@ Hello! I am David Jeong, a second year Computer Science major in Revelle. I enjo
 
 <img src="https://static.wikia.nocookie.net/veggietales-the-ultimate-veggiepedia/images/1/1e/Lenny2.png/revision/latest?cb=20161217185615" alt="carrot" height="400"/>
 
-[Nimish Prabhakaran](https://github.com/nprabhak17): Hi, I'm Nimish, a 3rd year Computer Science student with a minor in Math. I like Traveling, but in this unfortunate time i resort to video games. I despise the existence of vegetables and will never consume them (unless forced due to health concerns). 
+[Nimish Prabhakaran](https://github.com/nprabhak17): Hi, I'm Nimish, a 3rd year Computer Science student with a minor in Math. I like Traveling, but in this unfortunate time i resort to video games. I despise the existence of vegetables and will never consume them (unless forced due to health concerns).
+ 
 <img src="https://image.shutterstock.com/image-vector/mascot-illustration-featuring-chicken-drumstick-260nw-105484835.jpg" alt="notVeggie" height="400"/>
