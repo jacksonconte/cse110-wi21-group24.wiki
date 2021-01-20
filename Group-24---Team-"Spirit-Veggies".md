@@ -21,6 +21,9 @@ Hi, my name is Ahmed, and I'm a 4th year computer engineering student. My spirit
 
 Roger Ji:
 
-Noah Verdegan:
+[Noah Verdegan](https://github.com/noahverdegan):
+Hi all! I'm Noah Verdegan and I'm a second year Computer Science student in Revelle. I've spent quarantine playing games (recently into Celeste and Skyrim), watching anime, and walking my dog. My sprit vegetable is the asparagus because much like an asparagus I am tall and thin.
+
+<img src="https://static.wikia.nocookie.net/bigidea/images/e/ef/Imgarchie005.jpg/revision/latest?cb=20170331184617" alt="asparagus" height="400"/>
 
 David Jeong:
