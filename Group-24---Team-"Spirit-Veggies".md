@@ -10,7 +10,7 @@
 
 <img src="https://static.wikia.nocookie.net/bigidea/images/9/91/CallieFlowerPromo.png/revision/latest/scale-to-width-down/175?cb=20160104180057">
 
-Anurag Asthana: Hi everyone! My name is Anurag and I'm a second year CS student in ERC. I love watching and playing basketball as well as watching Netflix or anime. I'm also into photography (although I haven't been able to do much of that during the pandemic). My spirit vegetable is a cucumber because I really like eating them :). Check out my [personal Github](https://github.com/anuragasthana).
+[Anurag Asthana](https://github.com/anuragasthana): Hi everyone! My name is Anurag and I'm a second year CS student in ERC. I love watching and playing basketball as well as watching Netflix or anime. I'm also into photography (although I haven't been able to do much of that during the pandemic). My spirit vegetable is a cucumber because I really like eating them :).
 
 <img src="https://static.wikia.nocookie.net/heroes-and-villians/images/0/07/Larry01.png/revision/latest?cb=20180809210258" alt="cucumber" width="200"/>
 
