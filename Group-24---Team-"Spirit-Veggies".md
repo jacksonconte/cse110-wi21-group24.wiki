@@ -34,3 +34,6 @@ Hello! I am David Jeong, a second year Computer Science major in Revelle. I enjo
 [Anshul Singh](https://github.com/anshulsinghh): Hi, I'm Anshul and I'm a 3rd year Computer Science student. I like playing games like CSGO, League, and Valorant. I have a 1 year old husky named Sky, and I like taking her out for walks. My spirit vegetable is the carrots, because I like eating carrots.
 
 <img src="https://static.wikia.nocookie.net/veggietales-the-ultimate-veggiepedia/images/1/1e/Lenny2.png/revision/latest?cb=20161217185615" alt="carrot" height="400"/>
+
+[Nimish Prabhakaran](https://github.com/nprabhak17): Hi, I'm Nimish, a 3rd year Computer Science student with a minor in Math. I like Traveling, but in this unfortunate time i resort to video games. I despise the existence of vegetables and will never consume them (unless forced due to health concerns). 
+<img src="https://image.shutterstock.com/image-vector/mascot-illustration-featuring-chicken-drumstick-260nw-105484835.jpg" alt="notVeggie" height="400"/>
