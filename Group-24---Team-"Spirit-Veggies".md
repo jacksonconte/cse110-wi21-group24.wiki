@@ -27,3 +27,7 @@ Hi all! I'm Noah Verdegan and I'm a second year Computer Science student in Reve
 <img src="https://static.wikia.nocookie.net/bigidea/images/e/ef/Imgarchie005.jpg/revision/latest?cb=20170331184617" alt="asparagus" height="400"/>
 
 David Jeong:
+
+[Anshul Singh](https://github.com/anshulsinghh): Hi, I'm Anshul and I'm a 3rd year Computer Science student. I like playing games like CSGO, League, and Valorant. I have a 1 year old husky named Sky, and I like taking her out for walks. My spirit vegetable is the carrots, because I like eating carrots.
+
+<img src="https://static.wikia.nocookie.net/veggietales-the-ultimate-veggiepedia/images/1/1e/Lenny2.png/revision/latest?cb=20161217185615" alt="carrot" height="400"/>
