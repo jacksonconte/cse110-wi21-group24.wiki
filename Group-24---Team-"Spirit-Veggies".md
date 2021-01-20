@@ -22,3 +22,5 @@ Hi, my name is Ahmed, and I'm a 4th year computer engineering student. My spirit
 Roger Ji:
 
 Noah Verdegan:
+
+David Jeong:
