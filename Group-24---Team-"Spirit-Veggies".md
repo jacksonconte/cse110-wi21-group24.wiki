@@ -29,6 +29,8 @@ Hi all! I'm Noah Verdegan and I'm a second year Computer Science student in Reve
 [David Jeong](https://davidjeong0628.github.io/):
 Hello! I am David Jeong, a second year Computer Science major in Revelle. I enjoy taking walks, travelling, and listening to music. My spirit vegetable is Brussels sprout, for its name is cool and I eat it a lot.
 
+<img src="https://cdn0.iconfinder.com/data/icons/fruits-and-vegetables-fill/100/_1___-16-512.png" alt="brussels-sprout"/>
+
 [Anshul Singh](https://github.com/anshulsinghh): Hi, I'm Anshul and I'm a 3rd year Computer Science student. I like playing games like CSGO, League, and Valorant. I have a 1 year old husky named Sky, and I like taking her out for walks. My spirit vegetable is the carrots, because I like eating carrots.
 
 <img src="https://static.wikia.nocookie.net/veggietales-the-ultimate-veggiepedia/images/1/1e/Lenny2.png/revision/latest?cb=20161217185615" alt="carrot" height="400"/>
