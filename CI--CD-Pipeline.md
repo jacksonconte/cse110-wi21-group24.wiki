@@ -17,4 +17,4 @@ Not Working:
 - JSDocs (set up in progress)
 
 # Video Demonstration
-[GitHub Link](https://github.com/jacksonconte/cse110-wi21-group24/blob/master/specs/pipeline/Pipeline%20Demo.mp4)
+[GitHub Download Link](https://github.com/jacksonconte/cse110-wi21-group24/raw/master/specs/pipeline/Pipeline%20Demo.mp4)
