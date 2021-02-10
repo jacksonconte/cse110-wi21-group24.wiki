@@ -17,3 +17,4 @@ Not Working:
 - JSDocs (set up in progress)
 
 # Video Demonstration
+![Video](/media/vids/Pipeline_Demo.mp4)
