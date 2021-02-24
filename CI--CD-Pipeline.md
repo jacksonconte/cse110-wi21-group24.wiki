@@ -1,5 +1,5 @@
 # Diagram
-![Diagram of Team 24's Phase 1 build pipeline](media/imgs/pipeline.drawio.png)
+![Diagram of Team 24's Phase 1 build pipeline](media/imgs/pipelineflowchart.jpg)
 
 # Status
 
