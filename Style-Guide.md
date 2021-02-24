@@ -12,4 +12,4 @@
 
 - Install and enable the ESLint extension in VSCode.
 - Run `npm install` from the root directory.
-- (No action needed, just a warning) USE the .eslintrc.json configuration file in OUR REPO. Don't use other configs!
+- (No action needed, just a warning) USE the `.eslintrc.json` configuration file in OUR REPO. Don't use other configs!
