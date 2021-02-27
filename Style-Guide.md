@@ -7,7 +7,7 @@
 
 # Prettier
 
-We will use [Prettier](https://prettier.io/) to format our codebase.
+We will use [Prettier](https://prettier.io/) to format our code.
 
 **Two ways to format:**
 
