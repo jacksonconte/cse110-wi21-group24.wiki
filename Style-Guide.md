@@ -78,7 +78,7 @@ In order to run your tests, run `npm test`. The `package.json` file should alrea
 
 # Documentation
 
-For our documentation, we will be using `jsdoc2md` which is a program that has been set to run on all of the files in the source folder, scan function and class comment headers, and compile them into a markdown file to be pushed to the [repo](https://github.com/jacksonconte/cse110-wi21-group24/blob/master/docs/Documentation.md) and to [this wiki](https://github.com/jacksonconte/cse110-wi21-group24/wiki/Documentation).
+For our documentation, we will be using `jsdoc2md` which is a program that has been set to run on all of the files in the source folder, scan function and class comment headers, and compile them into a markdown file to be pushed to our [repository](https://github.com/jacksonconte/cse110-wi21-group24/blob/master/docs/Documentation.md) and to [this wiki](https://github.com/jacksonconte/cse110-wi21-group24/wiki/Documentation).
 
 However, this will require us to write the JavaScript headers for each of the functions and the classes. Here are some general guidelines to follow on commenting:
 
