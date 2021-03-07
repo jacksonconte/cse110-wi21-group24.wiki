@@ -60,9 +60,10 @@ Use unit testing with Jest to make sure that each JavaScript function is working
 For each unit test file, make sure you do the following:
 
 1. Make sure that the name of your testing file ends in `.test.js`, otherwise, the tests in this file will not be run.
-2. Import the function as a `const`. For instance, if there is a function called `addNum` in the file `sum.js` in the `source` folder, and the `.test.js` file that the test is being written in is in the \_\_tests\_\_ folder, then it would be imported using `const addNum = require("../source/sum");`
+2. Import the function as a `const`. For instance, if there is a function called `addNum` in the file `randomTest.js` in the `source` folder, and the `.test.js` file that the test is being written in is in the \_\_tests\_\_ folder, then it would be imported using `const addNum = require("../source/randomTest");`
 3. Use a `describe` function to group tests together. The tests can be grouped in whatever way we want but ideally, we should make each `describe` function to group tests by function we are running the tests on for consistency. The inputs for this function are a string description and an arrow function containing all of the tests.
 4. Use a `test` function to write a specific test for a function. The input for a `test` function is a short string description on what the test is doing and an arrow function containing the execution of the test using `expect` and `toBe` functions. If you have issues with this, check out Lab8 or the link provided below.
+5. Make sure that in the file that the function you are testing comes from, add a `module.exports = functionName` (where functionName is the name of the function you will test) at the end of the file. With the example above, `randomTest.js` should have `module.exports = addNum` at the end of the file.
 
 Some more info on how to write tests with Jest [here](https://jestjs.io/docs/en/getting-started).
 
