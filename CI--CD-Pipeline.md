@@ -10,11 +10,12 @@ Working:
   - WIP: defining style rules
     - .prettierrc config file
 - Manual pull request review procedure
-- Jest unit testing
+- Cypress E2E testing (manual, not integrated)
+- JSDocs
 
 Not Working:
 - Codequality (paywall)
-- JSDocs (set up in progress)
+- Jest unit testing (switched to Cypress)
 
-# Video Demonstration
+# Video Demonstration (outdated)
 [GitHub Download Link](https://github.com/jacksonconte/cse110-wi21-group24/raw/master/specs/pipeline/Pipeline%20Demo.mp4)
