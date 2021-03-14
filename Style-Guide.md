@@ -54,28 +54,15 @@ Check out the list of [stylelint rules](https://stylelint.io/user-guide/rules/li
 - Install and enable the [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
   extension in VSCode.
 
-# Unit Testing
+# Cypress Testing
+Prerequisite: Make sure you have the [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) VSCode extension installed on your local machine.
 
-Use unit testing with Jest to make sure that each JavaScript function is working as intended. 
-For each unit test file, make sure you do the following:
+Use end-to-end testing with Cypress to ensure that each UI feature is working as intended. If you are new to Cypress, be sure to read this [crash course](https://docs.cypress.io/guides/getting-started/writing-your-first-test.html#Write-your-first-test) on the official website, and refer to the lists of [actions](https://example.cypress.io/commands/actions) and [assertions](https://docs.cypress.io/guides/references/assertions.html#Chai) while designing your tests.
 
-1. Make sure that the name of your testing file ends in `.test.js`, otherwise, the tests in this file will not be run.
-2. Import the function as a `const`. For instance, if there is a function called `addNum` in the file `randomTest.js` in the `source` folder, and the `.test.js` file that the test is being written in is in the \_\_tests\_\_ folder, then it would be imported using `const randomTest = require("../source/randomTest");` and the function would be called using `randomTest.addNum()`.
-3. Use a `describe` function to group tests together. The tests can be grouped in whatever way we want but ideally, we should make each `describe` function to group tests by function we are running the tests on for consistency. The inputs for this function are a string description and an arrow function containing all of the tests.
-4. Use a `test` function to write a specific test for a function. The input for a `test` function is a short string description on what the test is doing and an arrow function containing the execution of the test using `expect` and `toBe` functions. If you have issues with this, check out Lab8 or the link provided below.
-5. Make sure that in the file that the function you are testing comes from, add a `module.exports = functionName` (where functionName is the name of the function you will test) at the end of the file. With the example above, `randomTest.js` should have `module.exports = addNum` at the end of the file.
-
-Some more info on how to write tests with Jest [here](https://jestjs.io/docs/en/getting-started).
-
-![An example of written tests](media/imgs/testing.png)
-
-**Using Jest in Our Project**
-
-In order to run your tests, run `npm test`. The `package.json` file should already include this script but if does not, remember to pull from master as the `package.json` file there has the script included.
-
-**NOTE**: Make sure that your testing files are all in the \_\_tests\_\_ folder and that only the filenames for the testing files end in `.test.js`, otherwise, the testing will not run properly.
-
-![An example of running `npm test`](media/imgs/testingscript.png)
+1. Go to cypress/integration and open the file that is relevant to the features you want to test, or create a new JS file if none of them are relevant.
+2. Create a `describe` function with a string parameter that describes the group of tests you will be creating and an arrow function that encompasses the tests themselves.
+3. Write a `beforeEach` function that includes `cy.visit('http://127.0.0.1:5500/source');`. Depending on what you are testing, you may also need to click certain buttons to get to a different part of the timer page (it's all on the same HTML file) and/or configure localStorage appropriately. Remember that each test you write will be run on a "clean slate", completely independent of the previous tests.
+4. When you are ready to run your tests, type `./node_modules/.bin/cypress open` into the command line to open Cypress in a GUI. Once you have tested all of your changes, commit and push. If you haven't had the chance to test your changes but are on the `dev` branch, add [UNTESTED] to your commit message and create a corresponding GitHub issue. 
 
 # Documentation
 
