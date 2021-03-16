@@ -79,4 +79,12 @@ However, this will require us to write the JavaScript headers for each of the fu
 Here is an example if this is difficult to follow
 ![Example of comment headers for JavaScript functions and classes](media/imgs/commenting.png)
 
+# How to Run Our Pipeline
+
+Our pipeline can be ran locally and through GitHub Actions.
+
+**Local:** Run `npm run pipeline`. This executes the shell script `pipeline.sh`. This script only runs the linting portion of our pipeline. To locally run the testing portion, follow the instructions [above](#cypress-testing)
+
+**GitHub Actions:** Every push/pull request will trigger our pipeline which is defined in the `.github/workflows` directory.
+
 ## Good luck coding everyone! :smiley:
