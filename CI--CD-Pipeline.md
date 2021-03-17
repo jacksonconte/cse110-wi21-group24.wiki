@@ -1,4 +1,4 @@
-Please refer to the "Pipeline Info" page on this wiki for the latest information on our pipeline.
+Please refer to the "Pipeline Info" page on this wiki to learn how to use our pipeline.
 
 # Diagram
 ![Diagram of Team 24's Phase 1 build pipeline](media/imgs/pipelineflowchart.jpg)
