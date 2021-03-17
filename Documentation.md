@@ -387,4 +387,4 @@ updates timer readout on page
 logs a distraction during the work pomo
 
 **Kind**: global function  
-Done in 0.94s.
+Done in 0.81s.
