@@ -1,6 +1,6 @@
 # Welcome to the Spirit Veggies wiki!
 
-[Intro video](https://youtu.be/vipMiPWDx68)
+[Product intro video](https://youtu.be/vipMiPWDx68)
 
 ### Who are the Spirit Veggies?
 
