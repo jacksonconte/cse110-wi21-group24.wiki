@@ -1,5 +1,7 @@
 # Welcome to the Spirit Veggies wiki!
 
+[Intro video](https://youtu.be/vipMiPWDx68)
+
 ### Who are the Spirit Veggies?
 
 [Jackson Conte](github.com/jacksonconte): Hi, my name's Jackson and I'm a second year CS major. Besides writing code, I also like to write music and short fiction, although none of it is particularly good. My spirit vegetable is a tomato because it's not actually a vegetable. It has impostor syndrome, just like me!
